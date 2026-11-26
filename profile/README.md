@@ -119,3 +119,36 @@ Prebuilt binaries for Linux, macOS, and Windows are available on the [releases](
 
 ## Join Monocle Network
 Monocle Network welcomes contributions. See the repositories for contributing guides, open issues, and ways to get involved. Look for [good first issue](https://github.com/monocle-network/monocle/issues?q=is%3Aissue+state%3Aopen+label%3A%22good+first+issue%22) or [help-wanted](https://github.com/monocle-network/meta/issues?q=state%3Aopen%20label%3A%22help%20wanted%22) labels or find other ways to [get involved](https://monoclenetwork.org/get-involved).
+
+
+## Support Monocle
+
+Monocle Network is bootstrapped. No investors, no venture funding, no network token. The network is funded entirely by its own fees, and contributors are compensated only when collected fees allow.
+
+If Monocle is useful to you, please consider supporting the network. Donations help fund contributor compensation.
+
+---
+
+### Monero Donation Address
+
+<div align="left">
+  <img src="https://github.com/monocle-network/design/blob/main/assets/qr-codes/monero-donation-address.PNG?raw=true" alt="Monero donation address">
+</div>
+<br>
+
+XMR address:
+
+`491NTUCgGiQLusEVcbY3YR9yHS58tadS6UKCzSDHE3mCVGjS8WfdzjR2oGjajr2BVb4KREj4EWh7V3gsDEj64yWZL9yxmtV`
+
+---
+
+### Bitcoin Donation Address
+
+<div align="left">
+  <img src="https://github.com/monocle-network/design/blob/main/assets/qr-codes/bitcoin-donation-address.PNG?raw=true" alt="Bitcoin donation address">
+</div>
+<br>
+
+BTC address:
+
+`bc1q73atgzspzsr95tvyf592fc9vvzja7tszsw2hv40pz7ve4ejgf6hqu9dqyt`
