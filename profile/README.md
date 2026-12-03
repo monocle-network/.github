@@ -55,7 +55,7 @@ Contributor role requirements and activity reports.
 ### [`compensation`](https://github.com/monocle-network/compensation)
 Contributor compensation requests.
 
-### [`monocle.wiki-source`](https://github.com/monocle-network/monocle.wiki-source)
+### [`monocle.wiki-source`](https://github.com/monocle-network/wiki)
 Source for [Monocle Wiki](https://monocle.wiki), a knowledge base powered by _An Otter Wiki_.
 
 ### [`website`](https://github.com/monocle-network/website)
