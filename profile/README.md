@@ -75,7 +75,10 @@ API for [Monocle Markets](https://monocle.markets).
 -->
 
 ### [`haveno-bounties`](https://github.com/monocle-network/haveno-bounties)
-Discussion and tracking of community-sponsored bounties for the improvement of the original Haveno.
+Tracking of community-sponsored bounties for the improvement of the original Haveno.
+
+### [`monocle-bounties`](https://github.com/monocle-network/monocle-bounties)
+Tracking of Monocle Network bounties.
 
 ### [`appeals`](https://github.com/monocle-network/appeals)
 Appeals allows peers to have an arbitrator's decision reviewed by a different arbitrator.
