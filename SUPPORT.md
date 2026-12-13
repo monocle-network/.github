@@ -10,7 +10,7 @@ SimpleX is the fastest way to reach Monocle, with contributor responses often wi
 
 The [Monocle.Wiki](https://monocle.wiki) is a knowledge base covering things like getting started, backing up and restoring your data, and other how-to guides.
 
-## Get Help on GitHub
+## Get help on GitHub
 
 If you prefer to get help without leaving GitHub you can open an issue or start a community discussion.
 
