@@ -17,8 +17,8 @@ For how and where to report, severity criteria, bounty details, and the full dis
 
 ## What not to report here
 
-- General support questions and troubleshooting - see SUPPORT.md
-- Trade disputes - these are handled by the dispute resolution process, not a security matter
+- General support questions and troubleshooting. See [SUPPORT.md](https://github.com/monocle-network/.github/blob/main/SUPPORT.md)
+- Trade disputes. These are handled by the [dispute resolution process](https://monoclenetwork.org/dispute-resolution), not a security matter
 
 ## Bounties
 
