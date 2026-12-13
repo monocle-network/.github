@@ -19,6 +19,13 @@ This document is a general guide for contributing across all other Monocle Netwo
 
 Contributor candidates are expected to demonstrate a track record of useful contributions - in the Monocle community or elsewhere in the Monero space. A good way to start is by being helpful in the community.
 
+Aspiring contributors looking for their contributions to be compensated can check the following places:
+
+- [Get Involved](https://monoclenetwork.org/get-involved) page on the Monocle website.
+- [Meta repository](https://github.com/monocle-network/meta/issues?q=is%3Aissue+state%3Aopen+label%3A%22help+wanted%22) compensated tasks will be listed with the label "help wanted".
+- [Haveno bounties repository](https://github.com/monocle-network/haveno-bounties/issues) to look for open Haveno Development Grant bounties.
+- [Monocle bounties repository](https://github.com/monocle-network/monocle-bounties/issues) to look for open Monocle bounties.
+
 Key things to know:
 
 - **Nyms welcome.** Contributors operate under nyms; no personal information is required, only a nym and an XMR address when requesting compensation
